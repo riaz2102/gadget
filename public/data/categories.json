@@ -1,0 +1,58 @@
+[
+  {
+    "id": 1,
+    "name": "Smartphones",
+    "slug": "smartphones",
+    "image": "https://emilly-store1.myshopify.com/cdn/shop/files/Category_2.png?v=1721990593&width=512",
+    "description": "Latest Android and iOS smartphones from top brands."
+  },
+  {
+    "id": 2,
+    "name": "Laptops",
+    "slug": "laptops",
+    "image": "https://emilly-store1.myshopify.com/cdn/shop/files/Category_1.png?v=1721990593&width=512",
+    "description": "Powerful laptops for work, gaming, and creativity."
+  },
+  {
+    "id": 3,
+    "name": "Smartwatches",
+    "slug": "smartwatches",
+    "image": "https://emilly-store1.myshopify.com/cdn/shop/files/Category_4.png?v=1721990594&width=512",
+    "description": "Stylish smartwatches to track your fitness and time."
+  },
+  {
+    "id": 4,
+    "name": "Headphones",
+    "slug": "headphones",
+    "image": "https://emilly-store1.myshopify.com/cdn/shop/files/Category_5.png?v=1721990594&width=512",
+    "description": "Noise-cancelling headphones with premium sound quality."
+  },
+  {
+    "id": 5,
+    "name": "Cameras",
+    "slug": "cameras",
+    "image": "https://emilly-store1.myshopify.com/cdn/shop/files/Category_1.png?v=1721990593&width=512",
+    "description": "Capture your best moments with DSLR and mirrorless cameras."
+  },
+  {
+    "id": 6,
+    "name": "Gaming Consoles",
+    "slug": "gaming-consoles",
+    "image": "https://emilly-store1.myshopify.com/cdn/shop/files/Category_5.png?v=1721990594&width=512",
+    "description": "Next-gen gaming consoles for an immersive experience."
+  },
+  {
+    "id": 7,
+    "name": "Drones",
+    "slug": "drones",
+    "image": "https://emilly-store1.myshopify.com/cdn/shop/files/Category_4.png?v=1721990594&width=512",
+    "description": "High-quality drones with 4K cameras and long flight time."
+  },
+  {
+    "id": 8,
+    "name": "Speakers",
+    "slug": "speakers",
+    "image": "https://emilly-store1.myshopify.com/cdn/shop/files/Category_2.png?v=1721990593&width=512",
+    "description": "Wireless Bluetooth speakers for home and outdoor use."
+  }
+]

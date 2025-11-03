@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "name": "Wireless Headphones",
+    "brand": "Sony",
+    "category": "Electronics",
+    "price": 149.99,
+    "rating": 4.6,
+    "stock": 25,
+    "discount": 10,
+    "image": "https://emilly-store1.myshopify.com/cdn/shop/files/Category_6p_7f0b9052-0acc-4750-915c-03279a842769.jpg?v=1722233859&width=1080",
+    "description": "High-quality wireless headphones with noise cancellation and 30-hour battery life."
+  },
+  {
+    "id": 2,
+    "name": "Smart Watch",
+    "brand": "Apple",
+    "category": "Gadgets",
+    "price": 399.99,
+    "rating": 4.8,
+    "stock": 15,
+    "discount": 5,
+    "image": "https://emilly-store1.myshopify.com/cdn/shop/files/product-54_55ae264f-b603-4c13-bcd6-d463b9a668c0.jpg?v=1722935322&width=720",
+    "description": "Stay connected and track your health with the new Apple Smart Watch Series 9."
+  },
+  {
+    "id": 3,
+    "name": "Running Shoes",
+    "brand": "Nike",
+    "category": "Footwear",
+    "price": 119.99,
+    "rating": 4.5,
+    "stock": 40,
+    "discount": 15,
+    "image": "https://emilly-store1.myshopify.com/cdn/shop/files/product-77_5d100194-b6ef-4a43-92ec-9b4f1a552a49.jpg?v=1722936669&width=720",
+    "description": "Lightweight and durable running shoes designed for comfort and performance."
+  },
+  {
+    "id": 4,
+    "name": "Leather Wallet",
+    "brand": "Fossil",
+    "category": "Accessories",
+    "price": 49.99,
+    "rating": 4.3,
+    "stock": 60,
+    "discount": 0,
+    "image": "https://emilly-store1.myshopify.com/cdn/shop/files/product-77_5d100194-b6ef-4a43-92ec-9b4f1a552a49.jpg?v=1722936669&width=720",
+    "description": "Classic men's leather wallet with multiple compartments and premium stitching."
+  },
+  {
+    "id": 5,
+    "name": "Cotton T-Shirt",
+    "brand": "H&M",
+    "category": "Clothing",
+    "price": 19.99,
+    "rating": 4.1,
+    "stock": 100,
+    "discount": 20,
+    "image": "https://emilly-store1.myshopify.com/cdn/shop/files/product-77_5d100194-b6ef-4a43-92ec-9b4f1a552a49.jpg?v=1722936669&width=720",
+    "description": "Soft and comfortable 100% cotton T-shirt available in multiple colors."
+  },
+  {
+    "id": 6,
+    "name": "Bluetooth Speaker",
+    "brand": "JBL",
+    "category": "Audio",
+    "price": 89.99,
+    "rating": 4.7,
+    "stock": 45,
+    "discount": 12,
+    "image": "https://emilly-store1.myshopify.com/cdn/shop/files/product-62.jpg?v=1723004567&width=720",
+    "description": "Portable Bluetooth speaker with deep bass and waterproof design for outdoor use."
+  },
+  {
+    "id": 7,
+    "name": "Gaming Mouse",
+    "brand": "Logitech",
+    "category": "Computer Accessories",
+    "price": 59.99,
+    "rating": 4.6,
+    "stock": 70,
+    "discount": 8,
+    "image": "https://emilly-store1.myshopify.com/cdn/shop/files/product-59.jpg?v=1723012345&width=720",
+    "description": "Ergonomic gaming mouse with RGB lighting and adjustable DPI up to 12000."
+  },
+  {
+    "id": 8,
+    "name": "4K Smart TV",
+    "brand": "Samsung",
+    "category": "Electronics",
+    "price": 799.99,
+    "rating": 4.9,
+    "stock": 10,
+    "discount": 5,
+    "image": "https://emilly-store1.myshopify.com/cdn/shop/files/product-60.jpg?v=1723016789&width=720",
+    "description": "Crystal clear 55-inch 4K UHD Smart TV with voice assistant and HDR10+."
+  },
+  {
+    "id": 9,
+    "name": "Wireless Keyboard",
+    "brand": "Dell",
+    "category": "Computer Accessories",
+    "price": 39.99,
+    "rating": 4.4,
+    "stock": 80,
+    "discount": 10,
+    "image": "https://emilly-store1.myshopify.com/cdn/shop/files/Category_5g_5eafa54e-6191-490b-8e68-927b67186ca2.jpg?v=1722233561&width=1080",
+    "description": "Slim wireless keyboard with quiet keys and long battery life."
+  },
+  {
+    "id": 10,
+    "name": "Fitness Tracker Band",
+    "brand": "Fitbit",
+    "category": "Wearables",
+    "price": 129.99,
+    "rating": 4.5,
+    "stock": 35,
+    "discount": 10,
+    "image": "https://emilly-store1.myshopify.com/cdn/shop/files/Category_1c_764ed0b4-8fbc-47c1-a8c9-ee21211eb8f6.jpg?v=1722233942&width=1080",
+    "description": "Track your heart rate, steps, and sleep with this waterproof fitness band."
+  }
+]

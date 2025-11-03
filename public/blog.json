@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "title": "The Future of E-Commerce: Trends to Watch in 2025",
+    "author": "Nur Ahmed Riaz",
+    "date": "2025-10-30",
+    "category": "Business",
+    "image": "https://emilly-store1.myshopify.com/cdn/shop/articles/blog-5_d79330b4-662c-4eaa-8b94-f57e9cf67b90.jpg?v=1738731760&width=720",
+    "description": "E-commerce is evolving faster than ever. Discover the top trends shaping the future of online shopping in 2025.",
+    "content": "From AI-driven personalization to same-day delivery expectations, e-commerce continues to redefine customer experience. Brands that leverage automation and AR shopping tools will dominate the digital marketplace."
+  },
+  {
+    "id": 2,
+    "title": "Why Learning JavaScript in 2025 Is Still a Smart Move",
+    "author": "Rafiul Hasan",
+    "date": "2025-09-14",
+    "category": "Programming",
+    "image": "https://emilly-store1.myshopify.com/cdn/shop/articles/blog-4_e5442633-f4ca-4166-8a8b-d20989ef8075.jpg?v=1738731758&width=720",
+    "description": "JavaScript remains one of the most in-demand programming languages. Here’s why it continues to be relevant in 2025.",
+    "content": "With frameworks like React, Next.js, and Node.js evolving rapidly, JavaScript powers the modern web. Whether you're a beginner or experienced dev, mastering JS ensures career growth and versatility."
+  },
+  {
+    "id": 3,
+    "title": "10 Simple Tips for Better Web Design",
+    "author": "Sara Jahan",
+    "date": "2025-08-05",
+    "category": "Design",
+    "image": "https://emilly-store1.myshopify.com/cdn/shop/articles/blog-1_6a9953ff-0806-42c3-b156-9a85864b43c3.jpg?v=1738731752&width=720",
+    "description": "Good design is invisible — but it makes your website unforgettable. Here are 10 practical tips to elevate your design.",
+    "content": "Use whitespace effectively, stick to a consistent color palette, and focus on readability. A clean, minimal, and mobile-friendly layout always leaves a strong impression."
+  },
+  {
+    "id": 4,
+    "title": "Mastering Data Science: A Complete Roadmap for Beginners",
+    "author": "Ayesha Khan",
+    "date": "2025-07-20",
+    "category": "Data Science",
+    "image": "https://emilly-store1.myshopify.com/cdn/shop/articles/blog-6.jpg?v=1738731750&width=720",
+    "description": "Step-by-step guide to becoming a data scientist — from Python basics to machine learning mastery.",
+    "content": "Start with Python, learn data visualization (Matplotlib, Seaborn), then explore machine learning using Scikit-learn and TensorFlow. Building real-world projects will make you job-ready."
+  }
+]
